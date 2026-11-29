@@ -1,0 +1,121 @@
+store,sku,name,category,on_hand,sold_30d
+Downtown,BEV-SYR-002,Caramel Syrup 750ml,Beverages,29,73
+Downtown,BEV-SYR-003,Vanilla Syrup 750ml,Beverages,15,111
+Downtown,BEV-TEA-007,Peach Iced Tea 12-pack,Beverages,4,64
+Downtown,BEV-WTR-010,Sparkling Water 500ml,Beverages,5,36
+Downtown,BEV-COF-012,Cold Brew Coffee 1L,Beverages,78,78
+Downtown,DRY-MLK-004,Oat Milk 1L,Dairy Alt,34,68
+Downtown,DRY-MLK-005,Almond Milk 1L,Dairy Alt,12,179
+Downtown,DRY-OAT-011,Rolled Oats 1kg,Pantry,88,132
+Downtown,PAN-RCE-020,Basmati Rice 5kg,Pantry,66,131
+Downtown,PAN-PAS-021,Penne Pasta 500g,Pantry,24,141
+Downtown,PAN-SAU-022,Marinara Sauce 680g,Pantry,12,118
+Downtown,PAN-OIL-023,Olive Oil 1L,Pantry,23,139
+Downtown,SNK-CHP-004,Sea Salt Chips 200g,Snacks,6,20
+Downtown,SNK-CHP-005,BBQ Chips 200g,Snacks,74,148
+Downtown,SNK-NUT-008,Roasted Almonds 300g,Snacks,68,136
+Downtown,SNK-BAR-009,Granola Bars 6-pack,Snacks,13,44
+Downtown,FRZ-PIZ-030,Margherita Pizza,Frozen,4,39
+Downtown,FRZ-BER-031,Mixed Berries 500g,Frozen,56,113
+Downtown,FRZ-ICE-032,Vanilla Ice Cream 1.5L,Frozen,3,42
+Downtown,HOU-DET-040,Laundry Detergent 2L,Household,17,101
+Downtown,HOU-PAP-041,Paper Towels 6-roll,Household,25,37
+Downtown,HOU-SOP-042,Dish Soap 750ml,Household,24,147
+Downtown,PER-SHM-050,Shampoo 400ml,Personal Care,22,163
+Downtown,PER-TPT-051,Toothpaste 120g,Personal Care,17,170
+Lakeside,BEV-SYR-002,Caramel Syrup 750ml,Beverages,10,153
+Lakeside,BEV-SYR-003,Vanilla Syrup 750ml,Beverages,23,140
+Lakeside,BEV-TEA-007,Peach Iced Tea 12-pack,Beverages,35,52
+Lakeside,BEV-WTR-010,Sparkling Water 500ml,Beverages,109,164
+Lakeside,BEV-COF-012,Cold Brew Coffee 1L,Beverages,88,88
+Lakeside,DRY-MLK-004,Oat Milk 1L,Dairy Alt,53,106
+Lakeside,DRY-MLK-005,Almond Milk 1L,Dairy Alt,7,49
+Lakeside,DRY-OAT-011,Rolled Oats 1kg,Pantry,17,168
+Lakeside,PAN-RCE-020,Basmati Rice 5kg,Pantry,60,151
+Lakeside,PAN-PAS-021,Penne Pasta 500g,Pantry,71,106
+Lakeside,PAN-SAU-022,Marinara Sauce 680g,Pantry,24,143
+Lakeside,PAN-OIL-023,Olive Oil 1L,Pantry,13,94
+Lakeside,SNK-CHP-004,Sea Salt Chips 200g,Snacks,106,106
+Lakeside,SNK-CHP-005,BBQ Chips 200g,Snacks,87,87
+Lakeside,SNK-NUT-008,Roasted Almonds 300g,Snacks,33,33
+Lakeside,SNK-BAR-009,Granola Bars 6-pack,Snacks,26,154
+Lakeside,FRZ-PIZ-030,Margherita Pizza,Frozen,17,103
+Lakeside,FRZ-BER-031,Mixed Berries 500g,Frozen,5,18
+Lakeside,FRZ-ICE-032,Vanilla Ice Cream 1.5L,Frozen,17,102
+Lakeside,HOU-DET-040,Laundry Detergent 2L,Household,6,83
+Lakeside,HOU-PAP-041,Paper Towels 6-roll,Household,37,123
+Lakeside,HOU-SOP-042,Dish Soap 750ml,Household,33,111
+Lakeside,PER-SHM-050,Shampoo 400ml,Personal Care,16,121
+Lakeside,PER-TPT-051,Toothpaste 120g,Personal Care,12,116
+Northgate,BEV-SYR-002,Caramel Syrup 750ml,Beverages,4,57
+Northgate,BEV-SYR-003,Vanilla Syrup 750ml,Beverages,9,66
+Northgate,BEV-TEA-007,Peach Iced Tea 12-pack,Beverages,9,91
+Northgate,BEV-WTR-010,Sparkling Water 500ml,Beverages,9,18
+Northgate,BEV-COF-012,Cold Brew Coffee 1L,Beverages,14,102
+Northgate,DRY-MLK-004,Oat Milk 1L,Dairy Alt,80,160
+Northgate,DRY-MLK-005,Almond Milk 1L,Dairy Alt,10,74
+Northgate,DRY-OAT-011,Rolled Oats 1kg,Pantry,79,119
+Northgate,PAN-RCE-020,Basmati Rice 5kg,Pantry,60,119
+Northgate,PAN-PAS-021,Penne Pasta 500g,Pantry,4,35
+Northgate,PAN-SAU-022,Marinara Sauce 680g,Pantry,9,88
+Northgate,PAN-OIL-023,Olive Oil 1L,Pantry,2,23
+Northgate,SNK-CHP-004,Sea Salt Chips 200g,Snacks,42,42
+Northgate,SNK-CHP-005,BBQ Chips 200g,Snacks,60,149
+Northgate,SNK-NUT-008,Roasted Almonds 300g,Snacks,54,54
+Northgate,SNK-BAR-009,Granola Bars 6-pack,Snacks,19,139
+Northgate,FRZ-PIZ-030,Margherita Pizza,Frozen,17,169
+Northgate,FRZ-BER-031,Mixed Berries 500g,Frozen,4,63
+Northgate,FRZ-ICE-032,Vanilla Ice Cream 1.5L,Frozen,20,50
+Northgate,HOU-DET-040,Laundry Detergent 2L,Household,11,113
+Northgate,HOU-PAP-041,Paper Towels 6-roll,Household,36,91
+Northgate,HOU-SOP-042,Dish Soap 750ml,Household,39,98
+Northgate,PER-SHM-050,Shampoo 400ml,Personal Care,10,15
+Northgate,PER-TPT-051,Toothpaste 120g,Personal Care,5,68
+Riverside,BEV-SYR-002,Caramel Syrup 750ml,Beverages,12,173
+Riverside,BEV-SYR-003,Vanilla Syrup 750ml,Beverages,22,163
+Riverside,BEV-TEA-007,Peach Iced Tea 12-pack,Beverages,24,60
+Riverside,BEV-WTR-010,Sparkling Water 500ml,Beverages,83,125
+Riverside,BEV-COF-012,Cold Brew Coffee 1L,Beverages,4,45
+Riverside,DRY-MLK-004,Oat Milk 1L,Dairy Alt,11,66
+Riverside,DRY-MLK-005,Almond Milk 1L,Dairy Alt,95,142
+Riverside,DRY-OAT-011,Rolled Oats 1kg,Pantry,27,54
+Riverside,PAN-RCE-020,Basmati Rice 5kg,Pantry,5,46
+Riverside,PAN-PAS-021,Penne Pasta 500g,Pantry,109,163
+Riverside,PAN-SAU-022,Marinara Sauce 680g,Pantry,24,180
+Riverside,PAN-OIL-023,Olive Oil 1L,Pantry,127,127
+Riverside,SNK-CHP-004,Sea Salt Chips 200g,Snacks,25,38
+Riverside,SNK-CHP-005,BBQ Chips 200g,Snacks,80,159
+Riverside,SNK-NUT-008,Roasted Almonds 300g,Snacks,71,107
+Riverside,SNK-BAR-009,Granola Bars 6-pack,Snacks,5,72
+Riverside,FRZ-PIZ-030,Margherita Pizza,Frozen,4,65
+Riverside,FRZ-BER-031,Mixed Berries 500g,Frozen,13,129
+Riverside,FRZ-ICE-032,Vanilla Ice Cream 1.5L,Frozen,7,42
+Riverside,HOU-DET-040,Laundry Detergent 2L,Household,1,16
+Riverside,HOU-PAP-041,Paper Towels 6-roll,Household,54,108
+Riverside,HOU-SOP-042,Dish Soap 750ml,Household,15,150
+Riverside,PER-SHM-050,Shampoo 400ml,Personal Care,168,168
+Riverside,PER-TPT-051,Toothpaste 120g,Personal Care,27,160
+Uptown,BEV-SYR-002,Caramel Syrup 750ml,Beverages,24,143
+Uptown,BEV-SYR-003,Vanilla Syrup 750ml,Beverages,97,97
+Uptown,BEV-TEA-007,Peach Iced Tea 12-pack,Beverages,113,113
+Uptown,BEV-WTR-010,Sparkling Water 500ml,Beverages,30,180
+Uptown,BEV-COF-012,Cold Brew Coffee 1L,Beverages,5,16
+Uptown,DRY-MLK-004,Oat Milk 1L,Dairy Alt,51,171
+Uptown,DRY-MLK-005,Almond Milk 1L,Dairy Alt,14,35
+Uptown,DRY-OAT-011,Rolled Oats 1kg,Pantry,20,118
+Uptown,PAN-RCE-020,Basmati Rice 5kg,Pantry,53,176
+Uptown,PAN-PAS-021,Penne Pasta 500g,Pantry,35,35
+Uptown,PAN-SAU-022,Marinara Sauce 680g,Pantry,49,122
+Uptown,PAN-OIL-023,Olive Oil 1L,Pantry,97,97
+Uptown,SNK-CHP-004,Sea Salt Chips 200g,Snacks,37,92
+Uptown,SNK-CHP-005,BBQ Chips 200g,Snacks,9,90
+Uptown,SNK-NUT-008,Roasted Almonds 300g,Snacks,43,65
+Uptown,SNK-BAR-009,Granola Bars 6-pack,Snacks,54,109
+Uptown,FRZ-PIZ-030,Margherita Pizza,Frozen,49,164
+Uptown,FRZ-BER-031,Mixed Berries 500g,Frozen,20,67
+Uptown,FRZ-ICE-032,Vanilla Ice Cream 1.5L,Frozen,58,116
+Uptown,HOU-DET-040,Laundry Detergent 2L,Household,60,149
+Uptown,HOU-PAP-041,Paper Towels 6-roll,Household,68,169
+Uptown,HOU-SOP-042,Dish Soap 750ml,Household,21,124
+Uptown,PER-SHM-050,Shampoo 400ml,Personal Care,140,140
+Uptown,PER-TPT-051,Toothpaste 120g,Personal Care,14,144

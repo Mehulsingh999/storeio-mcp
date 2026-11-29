@@ -1,0 +1,42 @@
+[
+  {
+    "q": "How many Caramel Syrup 750ml does Downtown have on the shelf right now?",
+    "answer": 29
+  },
+  {
+    "q": "How many Sea Salt Chips did lakeside sell in the last 30 days?",
+    "answer": 106
+  },
+  {
+    "q": "Which store has the most Peach Iced Tea on hand? Give that store's unit count.",
+    "answer": 113
+  },
+  {
+    "q": "How many products at Northgate are running low (under 7 days of stock left)?",
+    "answer": 13
+  },
+  {
+    "q": "How many Rolled Oats are on hand across all five stores combined?",
+    "answer": 231
+  },
+  {
+    "q": "How much oat milk did Uptown sell last month?",
+    "answer": 171
+  },
+  {
+    "q": "How many units of BEV-SYR-02 does Riverside have?",
+    "answer": 12
+  },
+  {
+    "q": "How many whole days of Caramel Syrup does Downtown have left at its current sales pace? Round down.",
+    "answer": 11
+  },
+  {
+    "q": "Propose moving 4 Caramel Syrup from Lakeside to Downtown. How many would Lakeside have left?",
+    "answer": 6
+  },
+  {
+    "q": "How many Sparkling Water does the down town store have?",
+    "answer": 5
+  }
+]
